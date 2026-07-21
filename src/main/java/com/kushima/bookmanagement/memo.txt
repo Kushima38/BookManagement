@@ -3,7 +3,8 @@ ApacheCommons
   よく使う処理を集めたライブラリ便利機能
 
 MyBatis
-  javaからsqlを使いやすくする便利なライブラリコードを書きやすくする
+  javaからsqlを使いやすくする便利なライブラリ。コードを書きやすくする
+  MyBatisでSQLの実行や、DBデータとJavaオブジェクトの変換を簡単にする
 
 Lombok
   getter・setter・コンストラクタなどの定型コードを自動生成してくれるライブラリ
