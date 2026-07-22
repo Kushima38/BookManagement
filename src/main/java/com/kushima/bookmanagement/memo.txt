@@ -1,3 +1,8 @@
+仕様書
+  BookとAuthorの関係は多対1
+  ※複数著者のパターンは今回考えない
+  Bookに巻数がある場合は考えない
+
 導入ライブラリ
 ApacheCommons
   よく使う処理を集めたライブラリ便利機能
@@ -11,3 +16,19 @@ Lombok
 導入ドライバ
 MySQL Connector/J
   javaとmysqlをつなぐためのドライバ
+
+DB作成
+CREATE TABLE authors(
+  id VARCHAR(36) PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  kana_name VARCHAR(100) NOT NULL
+);
+CREATE TABLE book_series(
+  id VARCHAR(36) PRIMARY KEY,
+  author_id VARCHAR(36) NOT NULL,
+  title VARCHAR(100) NOT NULL,
+  series_completed BOOLEAN NOT NULL DEFAULT FALSE,
+  registered_date DATE NOT NULL,
+  FOREIGN KEY (author_id) REFERENCES authors(id)
+);
+
