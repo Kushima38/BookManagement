@@ -32,3 +32,18 @@ CREATE TABLE book_series(
   FOREIGN KEY (author_id) REFERENCES authors(id)
 );
 
+INSERT INTO authors(id,name,kana_name)
+VALUES ('0001','荒木飛呂彦','アラキヒロヒコ'),
+       ('0002','尾田栄一郎','オダエイイチロウ'),
+       ('0003','久保帯人','クボタイト'),
+       ('0004','秋元治','アキモトオサム'),
+       ('0005','岸本斉史','キシモトマサシ');
+
+INSERT INTO book_series(id,author_id,title,series_completed,registered_date)
+VALUES ('0001','0001','ジョジョの奇妙な冒険',0,'2023-03-24'),
+       ('0002','0001','バオー来訪者',1,'2024-01-03'),
+       ('0003','0002','ONE PIECE',0,'2024-08-04'),
+       ('0004','0003','BLEACH',1,'2025-04-13'),
+       ('0005','0003','BURN THE WITCH',0,'2025-08-08'),
+       ('0006','0004','こちら葛飾区亀有公園前派出所',1,'2026-02-27'),
+       ('0007','0005','NARUTO',1,'2026-05-05');
