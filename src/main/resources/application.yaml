@@ -3,7 +3,7 @@ spring:
     name: book-management
 
   datasource:
-    url: jdbc:mysql://localhost:3306/book-management
+    url: jdbc:mysql://localhost:3306/book_management
     username: "root"
     password: "4423"
     driver-class-name: com.mysql.cj.jdbc.Driver
