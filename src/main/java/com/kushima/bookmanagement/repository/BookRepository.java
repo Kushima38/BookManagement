@@ -14,8 +14,8 @@ import org.apache.ibatis.annotations.Select;
 @Mapper
 public interface BookRepository {
   @Select("SELECT * FROM authors")
-  List<Author> getAuthor();
+  List<Author> findAllAuthors();
 
   @Select("SELECT * FROM book_series")
-  List<BookSeries> getBookSeries();
+  List<BookSeries> findAllBookSeries();
 }

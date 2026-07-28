@@ -17,10 +17,10 @@ public class BookService {
     this.repository = repository;
   }
 
-  public List<Author> getAuthor(){
-    return repository.getAuthor();
+  public List<Author> getAllAuthors(){
+    return repository.findAllAuthors();
   }
-  public List<BookSeries> getBookSeries(){
-    return repository.getBookSeries();
+  public List<BookSeries> getAllBookSeries(){
+    return repository.findAllBookSeries();
   }
 }
