@@ -12,4 +12,6 @@ public class BookSeries {
   private String title;
   private boolean seriesCompleted;
   private LocalDate registeredDate;
+  private String remark;
+  private boolean isDeleted;
 }
